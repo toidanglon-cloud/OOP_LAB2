@@ -16,8 +16,12 @@ void NgayThangNam::Nhap() {
 			cin.ignore(numeric_limits<streamsize>::max(), '\n');
 			continue;
 		}
-		if (iNgay < 1 || iThang < 1 || iThang>12 || iNam <= 0){
-			cout<<"Loi nhap ngay thang nam khong ton tai! Vui long nhap lai! "<<'\n';
+		if (iNgay < 1 || iThang < 1 || iThang>12 ){
+			cout<<"Loi nhap thang khong ton tai! Vui long nhap lai! "<<'\n';
+			continue;
+		}
+		if (iNam <= 0) {
+			cout << "Loi nhap nam khong ton tai! Vui long nhap lai! " << '\n';
 			continue;
 		}
 		int maxday = 31;
